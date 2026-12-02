@@ -41,14 +41,19 @@
 
 <table>
 <tr>
+  <td align="center"><img src="assets/certificates/cert_raikang_national_1st.jpg" width="300"><br><sub><b>2026 睿抗机器人开发者大赛（RAICOM）· 全国总决赛 · 国家一等奖</b><br>智能配送与分拣赛道 · 队伍「好好学习小分队」· 队长<br>证书编号 IITCHJRAIC26015442</sub></td>
   <td align="center"><img src="assets/certificates/cert_robocup_2026.jpg" width="300"><br><sub><b>2026 RoboCup 中国赛 · AI+智创未来 · 国家二等奖</b><br>队伍「Sincerely」· 队长</sub></td>
+  <td align="center"><img src="assets/certificates/cert_embedsys_fpga_2nd.jpg" width="300"><br><sub><b>2026 第九届全国大学生嵌入式芯片与系统设计竞赛 · FPGA 创新设计赛道 · 全国总决赛二等奖</b><br>作品「像素生息——动态音画窗景」<br>证书编号 SOC-03012648369</sub></td>
+</tr>
+<tr>
+  <td align="center"><img src="assets/certificates/cert_compdesign_2026.jpg" width="300"><br><sub><b>2026 第 19 届中国大学生计算机设计大赛 · 国家二等奖</b><br>作品《Bebater——通义千问驱动的智能辩论模拟系统》· 主力队员<br>证书编号 2026007869</sub></td>
   <td align="center"><img src="assets/certificates/cert_iscc_2025.jpg" width="300"><br><sub><b>2025 第 22 届 ISCC · 国家三等奖</b><br>智能安全赛 · 医疗配送机器人（智慧药房项目）</sub></td>
   <td align="center"><img src="assets/certificates/cert_robocup_2025.jpg" width="300"><br><sub><b>2025 中国机器人大赛暨 RoboCup 机器人世界杯 · 国家三等奖</b><br>创新创意赛 · 文化艺术创意 · 队伍「终极规律队」</sub></td>
 </tr>
 <tr>
-  <td align="center"><img src="assets/certificates/cert_raikang_national_1st.jpg" width="300"><br><sub><b>2026 睿抗机器人开发者大赛（RAICOM）· 全国总决赛 · 国家一等奖</b><br>智能配送与分拣赛道 · 队伍「好好学习小分队」· 队长<br>证书编号 IITCHJRAIC26015442</sub></td>
   <td align="center"><img src="assets/certificates/cert_raikang_provincial_1st.jpg" width="300"><br><sub><b>2026 睿抗机器人开发者大赛（RAICOM）· 辽宁赛区 · 一等奖</b><br>智能配送与分拣赛道 · 队伍「好好学习小分队」· 队长<br>证书编号 IITCHJRAIC26004437</sub></td>
-  <td align="center"><img src="assets/certificates/cert_embedsys_fpga_2nd.jpg" width="300"><br><sub><b>2026 第九届全国大学生嵌入式芯片与系统设计竞赛 · FPGA 创新设计赛道 · 全国总决赛二等奖</b><br>作品「像素生息——动态音画窗景」<br>证书编号 SOC-03012648369</sub></td>
+  <td align="center">&nbsp;</td>
+  <td align="center">&nbsp;</td>
 </tr>
 </table>
 
