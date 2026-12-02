@@ -48,7 +48,15 @@
 <tr>
   <td align="center"><img src="assets/certificates/cert_raikang_national_1st.jpg" width="300"><br><sub><b>2026 睿抗机器人开发者大赛（RAICOM）· 全国总决赛 · 国家一等奖</b><br>智能配送与分拣赛道 · 队伍「好好学习小分队」· 队长<br>证书编号 IITCHJRAIC26015442</sub></td>
   <td align="center"><img src="assets/certificates/cert_raikang_provincial_1st.jpg" width="300"><br><sub><b>2026 睿抗机器人开发者大赛（RAICOM）· 辽宁赛区 · 一等奖</b><br>智能配送与分拣赛道 · 队伍「好好学习小分队」· 队长<br>证书编号 IITCHJRAIC26004437</sub></td>
-  <td align="center">&nbsp;</td>
+  <td align="center"><img src="assets/certificates/cert_embedsys_fpga_2nd.jpg" width="300"><br><sub><b>2026 第九届全国大学生嵌入式芯片与系统设计竞赛 · FPGA 创新设计赛道 · 全国总决赛二等奖</b><br>作品「像素生息——动态音画窗景」<br>证书编号 SOC-03012648369</sub></td>
+</tr>
+</table>
+
+### 📚 证书集锦
+
+<table>
+<tr>
+  <td align="center"><img src="assets/certificates/cert_gallery_all.jpg" width="760"><br><sub><b>保研竞赛获奖证书集锦</b><br>睿抗国一 / 辽宁省赛一等奖 · RoboCup 国二 · 计算机设计国二 · ISCC 国三 · 中国机器人及人工智能大赛国三 · 嵌入式芯片与系统设计竞赛 FPGA 国二 · 蓝桥杯省二 等</sub></td>
 </tr>
 </table>
 
